@@ -1,0 +1,19 @@
+# 설치되는 프로그램과 모델 (수십 GB, setup.bat이 다시 받음)
+/bots/
+.venv/
+
+# 내 가사, 대화, 음원, 목소리 녹음
+/songs/
+/voice/
+*.wav
+*.mp3
+*.flac
+*.pth
+*.index
+
+# 비밀값과 임시 파일
+.env
+__pycache__/
+*.pyc
+*.part
+*.tmp
